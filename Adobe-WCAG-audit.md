@@ -33,3 +33,16 @@ Insight rapport link: https://pagespeed.web.dev/analysis/https-www-adobe-com/qsa
 6. Minify JavaScript (Est savings of 26KiB)
 7. Reduce unused CSS (Est savings of 78KiB)
 8. Avoid enormous network payloads (Total size was 17,849KiB)
+
+
+### Keyboard navigatie test
+Keyboard navigatie werkt zoals verwacht met uitklapmenu's waar je in door navigeert, escape knoppen die werken en een logische flow zonder je muis of trackpad te hoeven gebruiken.
+
+### Screenreader (Voice Over) test
+De voorgelezen tekst weergeeft duidelijk wat de koppen zijn, de interactieve mogelijkheden en de nodige beschrijvingen in een logische manier. Wanneer ik zonder naar m'n scherm te kijken door de pagina heen navigeer is het voor mij duidelijk wat de mogelijkheden van de pagina zijn en wat de berichten zijn die ze naar mij willen communiceren.
+
+### Interactive elements test
+Elementen van de pagina zijn gecontroleerd op juiste rollen, titels en semantiek. Hierin is te zien dat de website veel [div] tags gebruikt en voornamelijk op classes terugvalt voor juiste stijl van de site elementen. Op gebruikerservaring niveau is het voor mij duidelijk wat er mogelijk is qua interactie, maar personen met andere software kunnen hier mogelijk een minder positieve ervaring uit halen.
+
+### Headings test
+De heading structuur ziet er goed uit met een logische nesting in H3's binnen overkoepelende H2's. Ook is er maar één H1 tag aanwezig op de pagina. Deze ziet er goed uit!
